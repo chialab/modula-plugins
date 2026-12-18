@@ -72,6 +72,9 @@ Use `get_theming_instructions` for requested styling. `load_document`,
 
 ## Open and deliver documents
 
+- In the chat editor, third-party players appear as link cards. The exported document keeps the player.
+- For file, page and SCORM exports, share the download link returned by the tool when the host does not expose the attachment. The link expires after one hour.
+
 - To edit a Modula document the user attaches, read the supplied HTML file
   through the host's file tools (or another connector) and pass it once to
   `edit_document` as `html` (the whole file, or its head up to `</head>`); where
